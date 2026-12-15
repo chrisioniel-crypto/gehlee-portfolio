@@ -1,0 +1,836 @@
+
+/* =========================================
+   GEHLEE DANGCA - PERSONAL PORTFOLIO
+   Elegant Pink Aesthetic
+========================================= */
+
+/* GOOGLE FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --pink: #bd6688;
+    --dark-pink: #944563;
+    --light-pink: #f8e8ef;
+    --soft-pink: #fff7fa;
+    --rose: #e9b5c9;
+    --text: #493541;
+    --muted: #806b77;
+    --white: #ffffff;
+    --shadow: 0 12px 35px rgba(120, 58, 85, 0.10);
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--soft-pink);
+    color: var(--text);
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* =========================================
+   STICKY HEADER
+========================================= */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    width: 100%;
+    min-height: 75px;
+    padding: 15px 8%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: rgba(255, 247, 250, 0.95);
+    backdrop-filter: blur(15px);
+
+    border-bottom: 1px solid rgba(189, 102, 136, 0.12);
+    box-shadow: 0 3px 15px rgba(80, 40, 60, 0.04);
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--dark-pink);
+}
+
+.logo span {
+    color: var(--rose);
+}
+
+.header nav {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.header nav a {
+    position: relative;
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.header nav a::after {
+    content: "";
+    position: absolute;
+    bottom: -7px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--pink);
+    transition: 0.3s;
+}
+
+.header nav a:hover {
+    color: var(--pink);
+}
+
+.header nav a:hover::after {
+    width: 100%;
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: transparent;
+    color: var(--dark-pink);
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.hero {
+    min-height: 650px;
+    padding: 85px 10%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 65px;
+
+    background:
+        radial-gradient(circle at 80% 20%, #f4d6e2, transparent 35%),
+        linear-gradient(120deg, #fff9fb, #f8e4ec);
+}
+
+.hero-content {
+    max-width: 560px;
+}
+
+.subtitle {
+    color: var(--pink);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(65px, 8vw, 100px);
+    font-weight: 600;
+    line-height: 1.05;
+    margin: 22px 0;
+}
+
+.hero h1 span {
+    color: var(--pink);
+}
+
+.hero-content > p:not(.subtitle) {
+    max-width: 470px;
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 32px;
+
+    background: var(--pink);
+    color: var(--white);
+
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 500;
+
+    box-shadow: 0 8px 20px rgba(189, 102, 136, 0.22);
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: var(--dark-pink);
+    transform: translateY(-4px);
+    box-shadow: 0 12px 25px rgba(189, 102, 136, 0.3);
+}
+
+.hero-image {
+    flex-shrink: 0;
+    width: 370px;
+    height: 480px;
+
+    padding: 10px;
+    background: white;
+
+    border-radius: 180px 180px 15px 15px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: inherit;
+}
+
+/* =========================================
+   GENERAL SECTIONS
+========================================= */
+
+.section {
+    padding: 100px 10%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-title > p:first-child {
+    color: var(--pink);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.section-title h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 5vw, 48px);
+    font-weight: 600;
+    margin: 12px 0;
+}
+
+.section-title h2 span {
+    color: var(--pink);
+}
+
+.section-title > p:last-child:not(:first-child) {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* =========================================
+   ABOUT SECTION
+========================================= */
+
+.about {
+    background: var(--white);
+}
+
+.about-container {
+    max-width: 1100px;
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+    gap: 65px;
+}
+
+.about-container > img {
+    flex-shrink: 0;
+    width: 370px;
+    height: 450px;
+
+    padding: 10px;
+    background: var(--light-pink);
+
+    border-radius: 12px;
+    object-fit: cover;
+    object-position: center top;
+
+    box-shadow: var(--shadow);
+}
+
+.about-text {
+    flex: 1;
+    color: var(--muted);
+}
+
+.about-text h3 {
+    color: var(--dark-pink);
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    margin-bottom: 22px;
+}
+
+.about-text p {
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 17px;
+}
+
+.facts {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.facts > div {
+    padding: 18px 12px;
+    text-align: center;
+    background: var(--light-pink);
+    border-radius: 10px;
+}
+
+.facts h3 {
+    color: var(--dark-pink);
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.facts p {
+    font-size: 11px;
+    margin: 0;
+}
+
+/* =========================================
+   GALLERY SLIDER
+========================================= */
+
+.gallery {
+    background: #f8eaf0;
+}
+
+.slider {
+    position: relative;
+    max-width: 950px;
+    margin: auto;
+
+    padding: 15px;
+    background: white;
+
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+}
+
+.slides {
+    position: relative;
+    width: 100%;
+    height: 520px;
+    overflow: hidden;
+    background: #f4dce5;
+    border-radius: 10px;
+}
+
+.slide {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition: opacity 0.6s ease, visibility 0.6s ease;
+}
+
+.slide.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+    object-position: center;
+
+    background: #f4dce5;
+}
+
+/* SLIDER BUTTONS */
+
+.prev,
+.next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 5;
+
+    width: 45px;
+    height: 45px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.95);
+    color: var(--dark-pink);
+
+    font-size: 19px;
+    cursor: pointer;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.prev {
+    left: 25px;
+}
+
+.next {
+    right: 25px;
+}
+
+.prev:hover,
+.next:hover {
+    background: var(--pink);
+    color: white;
+}
+
+/* SLIDER DOTS */
+
+.dots {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 20px 0 8px;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+
+    border: none;
+    border-radius: 20px;
+
+    background: #e8bfd0;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.dot.active {
+    width: 28px;
+    background: var(--pink);
+}
+
+/* =========================================
+   CAREER SECTION
+========================================= */
+
+.career {
+    background: var(--white);
+}
+
+.career-container {
+    max-width: 1100px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.career-card {
+    position: relative;
+    padding: 32px 27px;
+
+    background: var(--soft-pink);
+    border-radius: 14px;
+    border: 1px solid #f1dce5;
+    border-bottom: 4px solid var(--pink);
+
+    transition: 0.3s;
+}
+
+.career-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow);
+}
+
+.career-card h3 {
+    color: var(--pink);
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.career-card h4 {
+    color: var(--dark-pink);
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    margin: 15px 0;
+}
+
+.career-card p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* =========================================
+   FEATURED MOMENTS
+========================================= */
+
+.moments {
+    background: var(--soft-pink);
+}
+
+.moments-container {
+    max-width: 1150px;
+    width: 100%;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+}
+
+.moment-card {
+    min-width: 0;
+    background: white;
+
+    border-radius: 15px;
+    overflow: hidden;
+
+    box-shadow: var(--shadow);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.moment-card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 18px 40px rgba(120, 58, 85, 0.16);
+}
+
+/* PHOTO */
+
+.moment-card img {
+    display: block;
+    width: 100%;
+    height: 350px;
+
+    object-fit: cover;
+    object-position: center top;
+
+    background: var(--light-pink);
+    transition: transform 0.5s ease;
+}
+
+.moment-card:hover img {
+    transform: scale(1.04);
+}
+
+/* CARD INFORMATION */
+
+.moment-info {
+    padding: 25px;
+}
+
+.moment-info span {
+    display: block;
+    color: var(--pink);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.moment-info h3 {
+    color: var(--dark-pink);
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    margin: 12px 0;
+}
+
+.moment-info p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    padding: 55px 20px;
+    text-align: center;
+    background: #f3dce6;
+}
+
+footer h2 {
+    color: var(--dark-pink);
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+footer h2 span {
+    color: var(--pink);
+}
+
+footer p {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .hero {
+        padding: 70px 7%;
+        gap: 35px;
+    }
+
+    .hero-image {
+        width: 320px;
+        height: 420px;
+    }
+
+    .about-container {
+        gap: 35px;
+    }
+
+    .about-container > img {
+        width: 300px;
+        height: 400px;
+    }
+
+    .moments-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .header {
+        min-height: 68px;
+        padding: 14px 6%;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .header nav {
+        display: none;
+
+        position: absolute;
+        top: 100%;
+        left: 0;
+
+        width: 100%;
+        padding: 25px 7%;
+
+        background: var(--soft-pink);
+
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 22px;
+
+        box-shadow: 0 10px 20px rgba(0,0,0,0.07);
+    }
+
+    .header nav.active {
+        display: flex;
+    }
+
+    .header nav a {
+        font-size: 14px;
+    }
+
+    /* HERO */
+
+    .hero {
+        min-height: auto;
+        padding: 75px 7%;
+
+        flex-direction: column;
+        text-align: center;
+        gap: 45px;
+    }
+
+    .hero h1 {
+        font-size: 65px;
+    }
+
+    .hero-content > p:not(.subtitle) {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-image {
+        width: min(300px, 85%);
+        height: 390px;
+    }
+
+    /* SECTIONS */
+
+    .section {
+        padding: 75px 7%;
+    }
+
+    .section-title {
+        margin-bottom: 40px;
+    }
+
+    .section-title h2 {
+        font-size: 35px;
+    }
+
+    /* ABOUT */
+
+    .about-container {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .about-container > img {
+        width: 100%;
+        max-width: 360px;
+        height: 420px;
+    }
+
+    .about-text {
+        width: 100%;
+    }
+
+    .facts {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    /* GALLERY */
+
+    .slides {
+        height: 350px;
+    }
+
+    .prev,
+    .next {
+        width: 38px;
+        height: 38px;
+        font-size: 15px;
+    }
+
+    .prev {
+        left: 15px;
+    }
+
+    .next {
+        right: 15px;
+    }
+
+    /* CAREER */
+
+    .career-container {
+        grid-template-columns: 1fr;
+    }
+
+    /* FEATURED MOMENTS */
+
+    .moments-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .moment-card img {
+        height: 280px;
+    }
+
+    .moment-info {
+        padding: 20px;
+    }
+
+    .moment-info h3 {
+        font-size: 20px;
+    }
+
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 500px) {
+
+    .hero h1 {
+        font-size: 55px;
+    }
+
+    .hero-image {
+        height: 350px;
+    }
+
+    .slides {
+        height: 260px;
+    }
+
+    .slider {
+        padding: 8px;
+    }
+
+    .facts {
+        grid-template-columns: 1fr;
+    }
+
+    .moments-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .moment-card img {
+        height: 380px;
+    }
+
+    .moment-info {
+        padding: 23px;
+    }
+
+}
